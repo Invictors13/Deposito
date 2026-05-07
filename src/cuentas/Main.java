@@ -12,7 +12,7 @@ public class Main {
         saldoActual = cuenta1.estado();
         System.out.println("El saldo actual es " + saldoActual);
 
-       
+      
         operaciones(cuenta1); // deposito
 
         saldoActual = cuenta1.estado();
@@ -22,5 +22,9 @@ public class Main {
     private static void operaciones(CCuenta cuenta1) {
         cuenta1.retirar(2300);
         cuenta1.ingresar(685);
+        
+        System.out.println("Segundo commit realizado");
     }
+     
+    
 } 
